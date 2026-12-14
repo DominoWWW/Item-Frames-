@@ -37,6 +37,8 @@ jobs:
           python -m pip install beet bolt
           beet build
       - name: Remove test files
+        env:
+          DATAPACK_PATH: build/${{ steps.metadata.outputs.RELEASE_NAME }}
         run: |
           NAMESPACE=$(find "$DATAPACK_PATH/data" -mindepth 1 -maxdepth 1 -type d -printf '%f\n' | head -n 1)
           test -n "$NAMESPACE"
@@ -47,6 +49,7 @@ jobs:
             "$DATAPACK_PATH/data/$NAMESPACE/test_instance"
       - name: Zip datapack
         env:
+          DATAPACK_PATH: build/${{ steps.metadata.outputs.RELEASE_NAME }}
           ASSET_PATH: ${{ steps.metadata.outputs.RELEASE_NAME }}_v${{ steps.metadata.outputs.VERSION }}_${{ steps.metadata.outputs.MINECRAFT_VERSION }}.zip
         run: |
           cd "$DATAPACK_PATH"

@@ -1,7 +1,7 @@
 {
     "name": "Item-Frames-Plus",
     "author": "DominoWWW",
-    "version": "1.1.0",
+    "version": "1.1.1",
     "require": [
         "bolt"
     ],
@@ -9,7 +9,7 @@
         "name": "Item Frames+",
         "description": [{"text":"Adds a crafting recipe for invisible item frames and the ability to lock them with a glass panes.","color":"gold"},{"text":"\nby DominoWWW","italic":true,"color":"yellow"}],
         "min_format": [94, 1],
-        "max_format": [121, 0],
+        "max_format": [129, 0],
 
         "zipped": false,
         "load": ["src"]

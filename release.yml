@@ -1,8 +1,5 @@
 Name: Item Frames+
-version: 1.1.0
-minecraft_version: 26.1-26.3
+version: 1.1.1
+minecraft_version: 1.21.11-26.4
 notes: |
-  - Added support for Minecraft 26.1+
-  - Added a automatic testing environment for developing
-  - Updated the github workflow to be more generic and easier to use
-  - Added Lockable Item Frames, which can be toggled with glass panes
+  - Added support for Minecraft 26.4
